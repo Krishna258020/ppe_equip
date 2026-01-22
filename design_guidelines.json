@@ -1,0 +1,144 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "Anti-AI Designer",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "fontFamily": "Outfit, sans-serif",
+      "weights": ["500", "600", "700"],
+      "usage": "Use for all page titles, card headers, and modal titles. Tracking tight."
+    },
+    "body": {
+      "fontFamily": "Manrope, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Use for all standard text, data tables, and inputs. Excellent for numbers."
+    },
+    "mono": {
+      "fontFamily": "JetBrains Mono, monospace",
+      "usage": "Use for ID numbers, medical codes, and raw data logs."
+    }
+  },
+  "colors": {
+    "theme": "Clinical Precision",
+    "light": {
+      "background": "#F8FAFC",
+      "foreground": "#0F172A",
+      "card": "#FFFFFF",
+      "cardForeground": "#0F172A",
+      "primary": "#0D9488",
+      "primaryForeground": "#FFFFFF",
+      "secondary": "#F1F5F9",
+      "secondaryForeground": "#0F172A",
+      "muted": "#F1F5F9",
+      "mutedForeground": "#64748B",
+      "accent": "#F0FDFA",
+      "accentForeground": "#0D9488",
+      "destructive": "#EF4444",
+      "destructiveForeground": "#FFFFFF",
+      "border": "#E2E8F0",
+      "input": "#E2E8F0",
+      "ring": "#0D9488"
+    },
+    "dark": {
+      "background": "#020617",
+      "foreground": "#F8FAFC",
+      "card": "#0F172A",
+      "cardForeground": "#F8FAFC",
+      "primary": "#14B8A6",
+      "primaryForeground": "#020617",
+      "secondary": "#1E293B",
+      "secondaryForeground": "#F8FAFC",
+      "muted": "#1E293B",
+      "mutedForeground": "#94A3B8",
+      "accent": "#115E59",
+      "accentForeground": "#F0FDFA",
+      "destructive": "#7F1D1D",
+      "destructiveForeground": "#F8FAFC",
+      "border": "#1E293B",
+      "input": "#1E293B",
+      "ring": "#14B8A6"
+    }
+  },
+  "layout": {
+    "grid": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "marketing": "grid grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8"
+    },
+    "spacing": {
+      "container": "p-6 md:p-8 lg:p-12",
+      "card": "p-6"
+    },
+    "radius": "rounded-lg"
+  },
+  "components": {
+    "buttons": {
+      "default": "h-10 px-4 py-2 rounded-lg font-medium transition-all active:scale-95",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-md hover:shadow-lg",
+      "ghost": "hover:bg-accent hover:text-accent-foreground"
+    },
+    "cards": {
+      "style": "bg-card text-card-foreground border border-border shadow-sm hover:shadow-md transition-shadow duration-200"
+    },
+    "inputs": {
+      "style": "h-10 rounded-lg border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "assets": {
+    "images": {
+      "doctors": [
+        "https://images.unsplash.com/photo-1615177393114-bd2917a4f74a?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1612636320854-776180f479d8?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1612943705904-e2e101abcd19?crop=entropy&cs=srgb&fm=jpg&q=85"
+      ],
+      "hospital_interior": [
+        "https://images.unsplash.com/photo-1596992199931-e9c6b6611495?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1549856625-824ce09aefc8?crop=entropy&cs=srgb&fm=jpg&q=85"
+      ],
+      "medical_equipment": [
+        "https://images.unsplash.com/photo-1579684288402-e3e337bcc7af?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "https://images.unsplash.com/photo-1691934286325-ef264d70ff7c?crop=entropy&cs=srgb&fm=jpg&q=85"
+      ]
+    },
+    "icons": "lucide-react"
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/70 dark:bg-black/60 border border-white/20 shadow-sm",
+    "gradients": {
+      "subtle": "bg-gradient-to-br from-slate-50 to-slate-100 dark:from-slate-900 dark:to-slate-950",
+      "active": "bg-gradient-to-r from-teal-500 to-emerald-500"
+    },
+    "shadows": {
+      "soft": "shadow-[0_4px_20px_-4px_rgba(0,0,0,0.05)]",
+      "glow": "shadow-[0_0_15px_rgba(13,148,136,0.3)]"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL DEPENDENCIES: npm install lucide-react recharts framer-motion clsx tailwind-merge @radix-ui/react-slot @radix-ui/react-dialog @radix-ui/react-dropdown-menu @radix-ui/react-label @radix-ui/react-select @radix-ui/react-switch @radix-ui/react-tabs @radix-ui/react-avatar @radix-ui/react-toast class-variance-authority",
+    "2. SETUP FONTS: Add 'Outfit' and 'Manrope' from Google Fonts to index.html or import in CSS.",
+    "3. CONFIGURE TAILWIND: Update tailwind.config.js with the colors and border radius defined in this JSON.",
+    "4. CREATE LAYOUT: Build a 'DashboardLayout' component with a fixed sidebar and top navbar. Use the 'glassmorphism' style for the top navbar.",
+    "5. BUILD PAGES: Implement Login, Admin Dashboard, User Management, Face Enrollment, Detections, and Settings.",
+    "6. FACE AUTH UI: Create a 'FaceScanner' component using framer-motion for a scanning line effect. Use a webcam library (like react-webcam) if needed, or mock it.",
+    "7. YOLO UI: Create a split-view component. Left: Image Upload/Camera. Right: Detection Results list. Use bounding boxes on the image.",
+    "8. CHARTS: Use Recharts for the Admin Dashboard. Style them to match the 'Clinical Precision' theme (Teal/Emerald/Slate).",
+    "9. DATA-TESTID: Add data-testid to all interactive elements (buttons, inputs, links) for testing."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "DO NOT use generic centered layouts. Use the 'Bento' grid strategy.",
+    "Use 2-3x more spacing than typical designs. 'p-8' is the new 'p-4'.",
+    "Every interaction needs micro-animations (hover, active, focus).",
+    "Use 'sonner' for toasts.",
+    "Ensure high contrast for text. No grey-on-grey.",
+    "Use 'lucide-react' for icons.",
+    "Dark mode must be deep slate, not pure black."
+  ]
+}
